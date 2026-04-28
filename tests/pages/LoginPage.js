@@ -1,10 +1,10 @@
 export default class LoginPage {
     constructor(page) {
         this.page = page;
-        this.usernameInput = page.locator('input[name="username"]');
+        this.usernameInput = page.locator('input[name="email"]');
         this.passwordInput = page.locator('input[name="password"]');
-        this.loginBtn = page.locator('button[type="submit"]');
-        this.dashboardHeader = page.locator('[class="oxd-alert-content oxd-alert-content--error"]")');
+        this.loginBtn = page.locator('input[type="submit"]');
+        this.home = page.locator('[class="navigation ui-tabs ui-widget ui-widget-content ui-corner-all"]');
     
     }
 
@@ -18,8 +18,8 @@ export default class LoginPage {
         await this.loginBtn.click();
     }
 
-    async isDashboardVisible() {
-        return await this.dashboardHeader.isVisible();
+    async isHomeVisible() {
+        return await this.home.isVisible();
     }
 
 

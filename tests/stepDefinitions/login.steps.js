@@ -14,7 +14,7 @@ When('clicks on login button', async function () {
     // Already handled in login method (best practice: avoid duplicate steps)
 });
 
-Then('user should be navigated to dashboard', async function () {
-    const isVisible = await this.loginPage.isDashboardVisible();
-    await expect(this.loginPage.dashboardHeader).toBeVisible();
+Then('user should be navigated to home', async function () {
+    const isVisible = await this.loginPage.isHomeVisible();
+    await expect(this.loginPage.home).toBeVisible();
 });
